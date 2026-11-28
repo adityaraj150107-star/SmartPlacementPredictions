@@ -41,24 +41,15 @@ The application includes a Flask web interface, a FastAPI backend, persistent SQ
 
 The interface is designed as a responsive, dark-themed workspace for desktop and mobile use. The dashboard provides access to AI assistance, ML prediction, student information, resume analysis, company opportunities, courses and skills, projects and reports, and a personal library.
 
-> Add the application's real screenshots to the repository under `docs/screenshots/` and replace the examples below with those image paths.
-
-<!--
 <p align="center">
-  <img src="docs/screenshots/ai-agent-workspace.png" width="95%" alt="SmartPlacementPredictions AI Agent Workspace">
-  <br><em>AI Agent Workspace</em>
+  <img src="docs/screenshots/ai-agent-workspace.svg" width="95%" alt="SmartPlacementPredictions AI Agent Workspace">
+  <br><em>AI Agent Workspace — captured from the supplied project demo video</em>
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/ml-algorithm-comparison.png" width="95%" alt="Four ML Algorithm Comparison">
-  <br><em>ML Prediction and Algorithm Comparison</em>
+  <img src="docs/screenshots/ml-algorithm-comparison.svg" width="95%" alt="Machine Learning Algorithm Comparison">
+  <br><em>Machine Learning Model Comparison — captured from the supplied project demo video</em>
 </p>
-
-<p align="center">
-  <img src="docs/screenshots/student-information.png" width="95%" alt="Student Information">
-  <br><em>Student Information</em>
-</p>
--->
 
 ## 🚀 Features
 
