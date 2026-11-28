@@ -1,25 +1,27 @@
 <div align="center">
 
 # 🎯 SmartPlacementPredictions
-### AI-Based Student Placement Prediction System
+### AI-Based Student Placement Prediction & Career Preparation Platform
 
-**A Python and Flask web application exploring machine-learning-driven insights for student placement outcomes.**
+**An AI-powered student placement platform combining machine learning predictions, resume analysis, career guidance, and an interactive AI assistant.**
 
 <p>
   <a href="https://github.com/adityaraj150107-star/SmartPlacementPredictions">
-    <img src="https://img.shields.io/badge/Project-SmartPlacementPredictions-6C5CE7?style=for-the-badge&logo=github&logoColor=white" alt="SmartPlacementPredictions" />
+    <img src="https://img.shields.io/badge/Project-SmartPlacementPredictions-6C5CE7?style=for-the-badge&logo=github&logoColor=white" alt="SmartPlacementPredictions">
   </a>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Flask-Web%20UI-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask">
+  <img src="https://img.shields.io/badge/FastAPI-REST%20API-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Machine%20Learning-Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn">
+  <img src="https://img.shields.io/badge/AI-Ollama%20%7C%20Gemini-8E75B2?style=for-the-badge" alt="AI">
+  <img src="https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
 </p>
 
 <p>
   <a href="#-overview">Overview</a> ·
   <a href="#-features">Features</a> ·
-  <a href="#-getting-started">Getting Started</a> ·
   <a href="#-architecture">Architecture</a> ·
+  <a href="#-installation">Installation</a> ·
   <a href="#-author">Author</a>
 </p>
 
@@ -29,149 +31,557 @@
 
 ## 📌 Overview
 
-**SmartPlacementPredictions** is an AI/ML-focused student placement prediction project built with Python and web technologies. It aims to provide a browser-based experience for entering student-related information and exploring placement-related prediction results.
+**SmartPlacementPredictions** is an AI/ML-based student placement prediction and career preparation platform developed using Python, Flask, FastAPI, SQLite, and modern frontend technologies.
 
-The project brings together a web interface, Flask request handling, and prediction logic. Actual outputs depend on the trained model, available input features, and the implementation configured in the repository.
+The platform helps students explore placement outcomes using machine learning algorithms, maintain their academic profile, review resumes, discover career-related information, and prepare for placements with an AI assistant.
 
-## ✨ Features
+The application includes a Flask web interface, a FastAPI backend, persistent SQLite storage, machine learning workflows, and AI capabilities powered primarily by local Ollama models with optional Google Gemini integration.
 
-- 🎯 **Placement prediction workflow** — designed around student placement-related inputs and results.
-- 🌐 **Web-based interface** — interact with the application through a browser.
-- 🐍 **Python backend** — handles application logic and request processing.
-- ⚡ **Flask application layer** — connects the UI with backend processing.
-- 🎨 **Frontend experience** — HTML, CSS, and JavaScript for page structure, styling, and interaction.
-- 🔐 **Account and email verification flows** — available where implemented and correctly configured in the codebase.
-- 🧩 **Expandable foundation** — can be extended with model evaluation, visual analytics, and additional student insights.
+## 🖥️ Project GUI
 
-> **Scope note:** Feature availability depends on the code and configuration in the repository. A model's accuracy or a particular authentication flow should only be claimed after testing the actual implementation.
+The interface is designed as a responsive, dark-themed workspace for desktop and mobile use. The dashboard provides access to AI assistance, ML prediction, student information, resume analysis, company opportunities, courses and skills, projects and reports, and a personal library.
 
-## 🧰 Technology Stack
+> Add the application's real screenshots to the repository under `docs/screenshots/` and replace the examples below with those image paths.
+
+<!--
+<p align="center">
+  <img src="docs/screenshots/ai-agent-workspace.png" width="95%" alt="SmartPlacementPredictions AI Agent Workspace">
+  <br><em>AI Agent Workspace</em>
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/ml-algorithm-comparison.png" width="95%" alt="Four ML Algorithm Comparison">
+  <br><em>ML Prediction and Algorithm Comparison</em>
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/student-information.png" width="95%" alt="Student Information">
+  <br><em>Student Information</em>
+</p>
+-->
+
+## 🚀 Features
+
+* 🎯 **Machine Learning Placement Prediction**
+  * Predict placement status using student-related academic and profile inputs.
+  * Compare four machine learning algorithms: Random Forest, Logistic Regression, Decision Tree, and Support Vector Machine (SVM).
+  * Evaluate accuracy, precision, recall, and F1-score on a reproducible train/test split.
+  * View model comparison metrics and confusion matrices.
+  * Save algorithm evaluation history and individual prediction history per student account.
+  * Automatically use a synthetic fallback dataset if the real dataset cannot be downloaded, allowing an offline demonstration.
+
+* 🤖 **AI Agent Workspace**
+  * A conversational Smart Placement AI assistant for project guidance, placement preparation, study support, coding, resumes, and career questions.
+  * Maintains conversation history for the signed-in user.
+  * Supports file and image attachments, photo input on supported devices, and a personal library.
+  * Includes web search, deep research, and interactive visualization capabilities.
+  * Supports image generation through the configured Gemini image model.
+  * Optional voice input and text-to-speech controls in the interface.
+
+* 📄 **Resume Analyzer**
+  * Upload a resume for text extraction and AI-assisted review.
+  * Supports PDF and DOCX resume files.
+  * Uses the configured AI provider to help review resume content and suggest improvements.
+
+* 👤 **Student Information**
+  * Maintain a student profile separately from the prediction form.
+  * Store course, semester/year, college, academic scores, internship/work experience, and skills.
+  * Reuse saved profile information in the student workspace.
+
+* 🏢 **Company Opportunities and Career Preparation**
+  * Access the company opportunities and career-related areas available in the dashboard.
+  * Use the AI assistant for placement guidance, interview preparation, and career questions.
+
+* 🔐 **Authentication and Account Security**
+  * One email-and-password login screen for students and administrators.
+  * Student registration with email OTP verification.
+  * Forgot-password and password-reset OTP flow.
+  * Brute-force protection through OTP attempt limits and API rate limiting.
+  * Persistent, expiring, revocable sessions stored in SQLite.
+  * Multiple-account switcher with an “Add another account” workflow.
+  * Role-based student and admin experiences.
+
+* 🛡️ **Admin Dashboard**
+  * Admin user management and account controls.
+  * Usage statistics and platform-level overview.
+  * Admin actions can revoke sessions when an account is disabled.
+
+* 📱 **Responsive Interface**
+  * Responsive HTML, CSS, and JavaScript interface.
+  * Dashboard navigation for desktop and mobile.
+  * Optional LAN access to open the application from a phone on the same Wi-Fi network.
+
+* 🧪 **Automated Backend Tests**
+  * Pytest suite for authentication, OTP lockout, session revocation, admin access, and offline ML fallback behavior.
+
+## 🧠 AI Agent Hub
+
+The dashboard opens with a conversational AI workspace built around one unified **Smart Placement AI Agent**.
+
+The assistant can help with:
+
+* SmartPlacementPredictions project explanation and technical viva preparation.
+* Placement preparation, interview questions, and career roadmaps.
+* Resume review and improvement suggestions.
+* ML concepts and placement prediction explanations.
+* Coding, academic, and project-related questions.
+* Web search with source links and deep-research reports.
+* Interactive charts, diagrams, and visual tools.
+* File and image-based questions when the selected AI provider supports them.
+
+### AI Workspace Tools
+
+| Tool | Purpose |
+|---|---|
+| Add Photos & Files | Attach supported images, PDF, DOCX, code, and text files |
+| Take Photo | Capture a photo on supported mobile devices |
+| Add from Library | Reuse files saved in the user's private library |
+| Create Image | Generate an image through the configured Gemini image model |
+| Sketch | Draw with a mouse or finger and send the sketch for AI analysis |
+| Web Search | Search the web and summarize results with source links |
+| Deep Research | Perform multiple searches and prepare a cited report |
+| Visualize | Create interactive charts, diagrams, and tools |
+
+The default language model is **Ollama** (local). **Gemini** can be used as a cloud fallback and is required for image understanding and image generation features. Provider settings are configured in `backend/.env`.
+
+## 🏗️ Project Architecture
+
+The application uses Flask as the browser-facing web interface and proxy, while FastAPI handles authentication, ML prediction, AI, file, and admin API operations. SQLite stores user accounts, sessions, OTP records, student profiles, notifications, activity, prediction history, and model evaluation history.
+
+```text
+                    ┌─────────────────────────────┐
+                    │       Student / Admin       │
+                    └──────────────┬──────────────┘
+                                   │
+                                   ▼
+                    ┌─────────────────────────────┐
+                    │        Web Browser          │
+                    │    HTML / CSS / JavaScript  │
+                    └──────────────┬──────────────┘
+                                   │
+                                   ▼
+                    ┌─────────────────────────────┐
+                    │       Flask Frontend        │
+                    │       UI + API Proxy        │
+                    │   Session Cookie + CSRF     │
+                    └──────────────┬──────────────┘
+                                   │
+                                   ▼
+                    ┌─────────────────────────────┐
+                    │       FastAPI Backend       │
+                    │       REST API Layer        │
+                    └──────────────┬──────────────┘
+                                   │
+          ┌────────────────────────┼────────────────────────┐
+          ▼                        ▼                        ▼
+  ┌────────────────┐      ┌────────────────┐       ┌────────────────┐
+  │ Authentication │      │ ML Prediction  │       │   AI Agent     │
+  │ OTP / Sessions │      │ Model Training │       │ Search / Files │
+  │ Student / Admin│      │ 4 Algorithms   │       │ Research / LLM │
+  └───────┬────────┘      └───────┬────────┘       └───────┬────────┘
+          │                       │                        │
+          │              ┌────────┴────────┐       ┌───────┴────────┐
+          │              ▼        ▼       ▼       ▼                ▼
+          │          Random   Logistic  Decision  Ollama         Gemini
+          │          Forest  Regression  Tree     Local LLM     Cloud AI
+          │
+          └────────────────────────┬─────────────────────────────┘
+                                   ▼
+                    ┌─────────────────────────────┐
+                    │        SQLite Database      │
+                    │ Users / Sessions / OTP      │
+                    │ Profiles / History / Logs   │
+                    └─────────────────────────────┘
+
+             Optional integration: Gmail SMTP for email OTP
+```
+
+## 🛠️ Tech Stack
 
 | Technology | Purpose |
 |---|---|
-| Python | Core application logic |
-| Flask | Web application and request handling |
-| HTML5 | Page structure |
-| CSS3 | Styling and responsive layouts |
-| JavaScript | Client-side interactions |
-| Machine Learning | Prediction logic, when a trained model is configured |
-| Git & GitHub | Version control and source hosting |
+| **Python 3.11+** | Core programming language |
+| **Flask** | Web interface, browser sessions, and API proxy |
+| **FastAPI** | Backend REST API |
+| **HTML5** | Web page structure |
+| **CSS3** | Responsive styling and dashboard layout |
+| **JavaScript** | Frontend interactions and API requests |
+| **SQLite3** | Users, sessions, OTPs, profiles, and history |
+| **Pandas** | Dataset loading and preparation |
+| **Scikit-learn** | ML pipelines, preprocessing, training, and evaluation |
+| **Random Forest** | Main trained placement prediction model |
+| **Logistic Regression** | Comparison algorithm |
+| **Decision Tree** | Comparison algorithm |
+| **SVM** | Comparison algorithm |
+| **Joblib** | Saving and loading trained ML models |
+| **Ollama** | Local language model execution |
+| **Google Gemini API** | Optional cloud AI, image understanding, and image generation |
+| **DDGS** | Live web search |
+| **LangChain / LangChain-Ollama** | LLM-related application dependencies |
+| **Pydantic** | API request validation |
+| **SlowAPI** | API rate limiting |
+| **bcrypt** | Password hashing |
+| **Uvicorn** | FastAPI ASGI server |
+| **Pytest / HTTPX** | Backend testing |
 
-## 🏗️ Architecture
+## 📁 Project Structure
 
-The high-level intended flow connects the browser UI to the Flask application and prediction logic.
+The project is organized into a root launcher, a backend service, and a frontend application.
 
-```mermaid
-flowchart TD
-    U["Student / User"] --> B["Web Browser"]
-    B --> UI["Frontend: HTML, CSS, JavaScript"]
-    UI -->|"Form / Request"| APP["Flask Application"]
-    APP --> VAL["Input Validation"]
-    VAL --> PRED["Prediction Logic"]
-    PRED --> MODEL["Trained ML Model"]
-    MODEL --> RESULT["Prediction Result"]
-    RESULT --> APP
-    APP -->|"Response"| UI
+```text
+SmartPlacementPredictions/
+│
+├── app.py                         # One-command application launcher
+│
+├── backend/
+│   ├── README.md                  # Backend setup and project notes
+│   ├── requirements.txt           # Python dependencies
+│   ├── .env.example               # Environment configuration template
+│   ├── pytest.ini                 # Pytest configuration
+│   ├── start_all.bat              # Start the complete application
+│   ├── start_backend.bat          # Start only the FastAPI backend
+│   ├── main.py                    # FastAPI API, auth, ML, AI, admin
+│   ├── database.py                # SQLite users, sessions, OTP, history
+│   ├── schemas.py                 # Request and response schemas
+│   ├── ml_model.py                # ML training, prediction, evaluation
+│   ├── agents.py                  # AI agent, Ollama/Gemini, search, research
+│   ├── files.py                   # File validation and text extraction
+│   ├── data/                      # Dataset downloaded or generated at runtime
+│   ├── models/                    # Trained model and metrics at runtime
+│   ├── uploads/                   # Per-user library uploads at runtime
+│   └── tests/                     # Pytest backend test suite
+│
+└── frontend/
+    ├── app.py                     # Flask frontend and API proxy
+    ├── templates/                 # HTML templates
+    └── static/                    # CSS, JavaScript, and static assets
 ```
 
-## 🔄 Typical User Workflow
+> Runtime folders such as `data/`, `models/`, and `uploads/` may be created automatically. The SQLite database is stored in the backend directory as `placement.db`.
 
-```mermaid
-flowchart TD
-    A(["Start"]) --> B["Open the Web App"]
-    B --> C["Enter Student Information"]
-    C --> D{"Input Valid?"}
-    D -- "No" --> E["Show Validation Message"]
-    E --> C
-    D -- "Yes" --> F["Send Request to Backend"]
-    F --> G["Process Input"]
-    G --> H["Run Prediction Logic"]
-    H --> I["Prepare Result"]
-    I --> J["Display Result"]
-    J --> K(["End"])
+## ⚙️ How It Works
+
+### 1. Login and Registration
+
+Students register using their name, email, and password. The application sends an email OTP for verification. Students and administrators use the same login screen; the saved account role determines the destination after login.
+
+### 2. Student Workspace
+
+After login, students access the dashboard and its available areas, including AI Agent, Dashboard, ML Prediction, Company Opportunities, Student Information, Resume Analyzer, Courses & Skills, Projects & Reports, and My Library.
+
+### 3. Student Information
+
+Students can save their academic profile, including course, semester/year, college, CGPA, school scores, internship/work experience, and skills. This profile is stored separately from the ML prediction form.
+
+### 4. ML Prediction
+
+The student enters the required placement-related inputs. The backend validates the data and runs the selected prediction workflow. The UI can compare Random Forest, Logistic Regression, Decision Tree, and SVM evaluation results and display metrics and confusion matrices.
+
+### 5. AI Assistance
+
+The AI Agent sends the user's prompt and supported attachments to the configured AI provider. Ollama is the default local text model; Gemini can be used as a fallback or for image-based requests. Web search, deep research, and visualization tools are also available.
+
+### 6. Resume and File Review
+
+The file service checks the actual uploaded file bytes rather than trusting the filename or browser MIME type. Supported uploads include images, PDF, DOCX, and plain-text/code files. PDF and DOCX text can be extracted for AI-assisted review.
+
+### 7. History and Admin
+
+The backend stores student prediction history and model evaluation history per account. Admin users can manage accounts and review platform usage information.
+
+## 📊 Machine Learning Models
+
+The application includes four algorithms for comparison:
+
+| Algorithm | Role in the Project |
+|---|---|
+| **Random Forest** | Main trained placement prediction pipeline |
+| **Logistic Regression** | Comparison and evaluation |
+| **Decision Tree** | Comparison and evaluation |
+| **Support Vector Machine (SVM)** | Comparison and evaluation |
+
+### Evaluation Metrics
+
+The evaluation workflow reports:
+
+* **Accuracy** — overall proportion of correct predictions.
+* **Precision** — proportion of predicted positive placements that are correct.
+* **Recall** — proportion of actual placed cases identified by the model.
+* **F1-score** — harmonic mean of precision and recall.
+* **Confusion Matrix** — comparison of actual and predicted classes.
+
+The comparison workflow uses the same reproducible train/test split for the algorithms being evaluated. Results depend on the dataset and its quality.
+
+### Dataset and Offline Fallback
+
+The application attempts to download the placement dataset automatically. It retries the download and validates the expected columns and minimum row count.
+
+If the dataset cannot be downloaded and no cached copy is available, the application generates a small synthetic dataset so the project can still run offline.
+
+> **Important:** Predictions trained on synthetic fallback data are for demonstration only. Replace it with a suitable real dataset before interpreting model performance. Placement probability is an estimate, not a guarantee of employment.
+
+## 🧠 AI Model Support
+
+### Local AI — Ollama
+
+Ollama is the default local LLM provider. Install Ollama and download the configured model:
+
+```powershell
+ollama pull llama3.2
 ```
 
-These diagrams describe the intended application flow; they do not guarantee every component is enabled in every local setup.
+The launcher can start Ollama when it is installed. You can also start it manually:
 
-## 🚀 Getting Started
+```powershell
+ollama serve
+```
+
+Keep Ollama running while using local AI features.
+
+### Cloud AI — Google Gemini
+
+Gemini is optional. It can be used as a cloud fallback and is needed for image understanding and image generation features.
+
+Create an API key through [Google AI Studio](https://aistudio.google.com/apikey), then add it to `backend/.env`.
+
+The image model is configured through `GEMINI_IMAGE_MODEL`; the supplied example uses `gemini-3.1-flash-image`.
+
+## 📦 Installation
 
 ### Prerequisites
 
-- Python installed on your system
-- Git recommended
-- VS Code recommended for development
+* Windows 10/11 recommended
+* Python 3.11 or newer
+* Git recommended
+* Ollama for local AI (optional but recommended)
+* Gmail account with a Google App Password for email OTP
+* Gemini API key for Gemini-powered image and cloud features (optional)
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```powershell
 git clone https://github.com/adityaraj150107-star/SmartPlacementPredictions.git
+```
+
+### 2. Move Into the Project
+
+```powershell
 cd SmartPlacementPredictions
 ```
 
-### 2. Create and activate a virtual environment
+Open PowerShell in the project root folder—the folder containing `app.py`.
 
-On Windows PowerShell:
+### 3. Create a Virtual Environment
 
 ```powershell
 python -m venv venv
+```
+
+### 4. Activate the Virtual Environment
+
+```powershell
 .\venv\Scripts\Activate.ps1
 ```
 
-### 3. Install dependencies
-
-If the project includes a root-level `requirements.txt`:
+If PowerShell blocks activation, run this in the current terminal and activate again:
 
 ```powershell
-python -m pip install -r requirements.txt
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+.\venv\Scripts\Activate.ps1
 ```
 
-If dependencies are stored in another directory, use the requirements file at the path present in your checkout.
+### 5. Install Dependencies
 
-### 4. Configure local settings
+```powershell
+pip install -r backend\requirements.txt
+```
 
-If the application uses environment variables, set them using the configuration format expected by the code. For email delivery, use the required SMTP settings and a provider-approved credential such as a Gmail App Password where applicable.
+### 6. Create the Environment File
 
-**Never commit real passwords, API keys, tokens, Gmail App Passwords, or populated `.env` files to GitHub.**
+Copy the supplied example configuration:
 
-### 5. Run the application
+```powershell
+Copy-Item backend\.env.example backend\.env
+notepad backend\.env
+```
 
-Use the entry point present in your project. If the Flask entry point is `app.py`, run:
+Set your own strong `FLASK_SECRET_KEY` and `ADMIN_PASSWORD` before the first run. Configure email and Gemini credentials if you want to use those integrations.
+
+## 🔑 Environment Variables
+
+The complete template is available in `backend/.env.example`.
+
+| Variable | Purpose |
+|---|---|
+| `FLASK_SECRET_KEY` | Flask session signing secret; set a long random value |
+| `ADMIN_EMAIL` | Email address for the initial admin account |
+| `ADMIN_PASSWORD` | Strong password for the initial admin account |
+| `OLLAMA_MODEL` | Local Ollama model; example: `llama3.2` |
+| `GEMINI_API_KEY` | Optional Gemini API key |
+| `GEMINI_TEXT_MODEL` | Gemini text model; example: `gemini-2.5-flash` |
+| `GEMINI_IMAGE_MODEL` | Gemini image model; example: `gemini-3.1-flash-image` |
+| `LLM_PROVIDER` | Provider selection: `auto`, `ollama`, or `gemini` |
+| `SMTP_HOST` | SMTP server; Gmail example: `smtp.gmail.com` |
+| `SMTP_PORT` | SMTP port; Gmail example: `587` |
+| `SMTP_USERNAME` | Gmail address used to send OTP emails |
+| `SMTP_PASSWORD` | Google App Password, not your normal Gmail password |
+| `SMTP_FROM` | Sender email address |
+| `LAN_ACCESS` | Set `true` to allow access from devices on the same Wi-Fi |
+| `PORT` | Flask website port; default: `5000` |
+| `BACKEND_URL` | FastAPI backend URL; default: `http://127.0.0.1:8000` |
+| `FLASK_ENV` | `development` or `production` |
+| `FLASK_DEBUG` | Enables debug mode only when explicitly set to `true` in development |
+| `SESSION_TTL_DAYS` | Session lifetime in days; default: `7` |
+| `MAX_OTP_ATTEMPTS` | Wrong OTP attempts allowed; default: `5` |
+
+### Gmail OTP Configuration
+
+For Gmail, create a Google App Password and configure:
+
+```env
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USERNAME=yourgmail@gmail.com
+SMTP_PASSWORD=your_16_character_google_app_password
+SMTP_FROM=yourgmail@gmail.com
+```
+
+Do not use your normal Gmail password.
+
+### Gemini Image Configuration
+
+```env
+GEMINI_API_KEY=your_real_api_key
+GEMINI_IMAGE_MODEL=gemini-3.1-flash-image
+```
+
+The selected model must be available to your Google account and API project.
+
+> Never commit `backend/.env`, API keys, SMTP credentials, or real passwords to GitHub.
+
+## ▶️ Run the Application
+
+The project is designed to start through **one command** from the repository root.
 
 ```powershell
 python app.py
 ```
 
-Open the local URL printed in the terminal. Flask commonly uses [http://127.0.0.1:5000](http://127.0.0.1:5000), but follow the address shown by your application.
+The launcher starts the application services, starts Ollama when available, launches the FastAPI backend and Flask website, and opens the browser.
 
-## 🖼️ Screenshots
+Open the website:
 
-Want to make the repository even more engaging? Add genuine screenshots of the running application—for example, the login page, prediction form, and result page—and reference the real image paths here.
+**http://127.0.0.1:5000**
 
-```markdown
-![Login Page](assets/login.png)
-![Prediction Form](assets/prediction.png)
-![Prediction Result](assets/results.png)
+The FastAPI backend runs internally on port 8000. You normally use the Flask website on port 5000.
+
+The first run may take longer because the ML model and dataset are initialized.
+
+### Optional Batch Launcher
+
+You can also use:
+
+```powershell
+backend\start_all.bat
 ```
 
-The screenshot paths above are examples; add the images before using these links.
+To run only the FastAPI backend:
 
-## 🔐 Security & Responsible Use
+```powershell
+backend\start_backend.bat
+```
 
-- Keep `.env`, credentials, tokens, and API keys out of version control.
-- Exclude virtual environments and generated files such as `venv/` and `__pycache__/`.
-- Validate all user-submitted data on the backend.
-- If accounts are implemented, use secure password hashing and appropriate session management.
-- Treat predictions as estimates, not guarantees of employment or a student's future outcome.
-- Document the dataset, limitations, and evaluation metrics before making claims about model performance.
+### Use the Application on Your Phone
 
-## 💡 Potential Enhancements
+1. Set `LAN_ACCESS=true` in `backend/.env`.
+2. Run `python app.py`.
+3. Read the phone/LAN URL printed in the terminal.
+4. Open that address on your phone while it is connected to the same Wi-Fi network.
 
-- Document the dataset, input features, and model-training process.
-- Add verified evaluation metrics using a held-out test set.
-- Introduce clear charts and explainable prediction insights.
-- Improve accessibility and mobile usability.
-- Include screenshots from the real running application.
-- Add tests and document known limitations.
+## 🔑 Default Admin Setup
+
+Before the first backend startup, configure your own admin credentials in `backend/.env`:
+
+```env
+ADMIN_EMAIL=admin@smartplacement.local
+ADMIN_PASSWORD=UseYourOwnStrongPassword
+```
+
+The admin account is created in SQLite during database initialization. Replace the example values with a strong, unique password before running the application.
+
+## 🧪 Running the Tests
+
+The backend includes a pytest suite. Run it from the project root:
+
+```powershell
+pip install -r backend\requirements.txt
+pytest backend
+```
+
+The tests use an isolated test application/database and cover authentication, OTP lockout, session revocation, admin access control, and offline ML fallback behavior.
+
+## 🩺 Quick Diagnostics
+
+If the project has startup or configuration problems, run the diagnostic script from the project root:
+
+```powershell
+python diagnose_project.py
+```
+
+It checks required project files, installed dependencies, the presence of `backend/.env`, and whether the main application ports are occupied. It does not print secret values.
+
+## 🔒 Security Notes
+
+This version includes several protections for a student project:
+
+| Area | Implementation |
+|---|---|
+| Login sessions | Stored in SQLite, hashed at rest, expire after the configured TTL, and can be revoked |
+| OTP protection | OTP expires and locks after repeated incorrect attempts |
+| Authentication rate limits | Auth endpoints are rate-limited per IP |
+| AI endpoint rate limits | Assistant, search, and image-generation endpoints are rate-limited |
+| Password storage | Passwords are hashed with bcrypt |
+| Browser token handling | Auth token is kept server-side; browser uses an HttpOnly session cookie |
+| CSRF | State-changing browser API requests require a CSRF token |
+| Cookies | HttpOnly and SameSite=Lax; Secure in production |
+| Security headers | X-Content-Type-Options, X-Frame-Options, Referrer-Policy, and HSTS in production |
+| File uploads | File type is checked from actual file bytes, not only the supplied filename or MIME type |
+
+For a real production deployment, also configure HTTPS/TLS, a reverse proxy, monitoring, structured logs, secure secret management, backups, and a full security review.
+
+## 🎯 Use Cases
+
+* 🎓 Students exploring placement-related ML predictions.
+* 📄 Students reviewing and improving their resumes.
+* 🧑‍💻 Students preparing for technical interviews and project viva.
+* 📚 Students seeking academic and coding assistance.
+* 🏢 Students exploring career and company-related information.
+* 🧠 Developers learning Flask, FastAPI, SQLite, Scikit-learn, and LLM integration.
+* 🛡️ Learners exploring authentication, OTP security, rate limiting, CSRF, and session management.
+
+## 🔮 Future Improvements
+
+* [ ] Add more placement datasets and document dataset provenance.
+* [ ] Add model explainability and feature-importance visualizations.
+* [ ] Expand the ML comparison and reporting dashboard.
+* [ ] Improve resume scoring and role-specific recommendations.
+* [ ] Add more career and company data integrations.
+* [ ] Add deployment automation and production monitoring.
+* [ ] Expand automated tests and accessibility coverage.
+
+## ⚠️ Disclaimer
+
+SmartPlacementPredictions is an educational AI/ML and placement-preparation project.
+
+Placement predictions are statistical estimates based on the dataset and input features. They are **not a guarantee of employment, selection, or future career outcomes**. If the synthetic fallback dataset is used, its predictions are for demonstration only and should not be treated as meaningful real-world placement estimates.
+
+AI-generated resume feedback, career guidance, web research, and other responses may be incomplete or inaccurate. Review important decisions independently. Do not upload confidential personal documents or secrets unless you understand the local/cloud AI provider configuration.
+
+## ⭐ Support
+
+If you find this project useful, consider giving the repository a ⭐ on GitHub.
+
+Suggestions, feedback, and improvements are welcome!
 
 ## 👨‍💻 Author
 
@@ -182,12 +592,12 @@ The screenshot paths above are examples; add the images before using these links
 [![GitHub](https://img.shields.io/badge/GitHub-adityaraj150107--star-181717?style=for-the-badge&logo=github)](https://github.com/adityaraj150107-star)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-FFB000?style=for-the-badge&logo=googlechrome&logoColor=black)](https://adityaraj150107-star.github.io/Aditya_Raj_Portfolio/)
 
-[**View SmartPlacementPredictions repository →**](https://github.com/adityaraj150107-star/SmartPlacementPredictions)
+[**View SmartPlacementPredictions Repository →**](https://github.com/adityaraj150107-star/SmartPlacementPredictions)
 
 </div>
 
 ---
 
 <div align="center">
-  <sub>Built with Python and a focus on AI/ML-based placement prediction.</sub>
+  <sub>Built with Python, Machine Learning, and AI for student placement preparation.</sub>
 </div>
