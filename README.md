@@ -42,8 +42,10 @@ The application includes a Flask web interface, a FastAPI backend, persistent SQ
 A quick look at the SmartPlacementPredictions workspace and its machine-learning model comparison dashboard.
 
 <p align="center">
-  <img src="docs/screenshots/ai-agent-workspace.jpg" width="49%" alt="SmartPlacementPredictions AI Agent Workspace">
-  <img src="docs/screenshots/ml-algorithm-comparison.jpg" width="49%" alt="Machine Learning Algorithm Comparison">
+  <img src="E:\SmartPlacementPredictions\docs\screenshots\AI_Agent_workspace.png" width="50%" alt="SmartPlacementPredictions AI Agent Workspace">
+  <img src="E:\SmartPlacementPredictions\docs\screenshots\Career_Opportunities.png" width="50%" alt="Career Opportunities">
+  <img src="E:\SmartPlacementPredictions\docs\screenshots\ML_Predictions.png" width="50%" alt="Machine Learning Predictions Algorithms">
+  <img src+=>
 </p>
 
 <p align="center">
