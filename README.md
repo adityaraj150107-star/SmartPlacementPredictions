@@ -39,17 +39,17 @@ The application includes a Flask web interface, a FastAPI backend, persistent SQ
 
 ## 🖥️ Project GUI
 
-The interface is designed as a responsive, dark-themed workspace for desktop and mobile use. The dashboard provides access to AI assistance, ML prediction, student information, resume analysis, company opportunities, courses and skills, projects and reports, and a personal library.
+A quick look at the SmartPlacementPredictions workspace and its machine-learning model comparison dashboard.
 
 <p align="center">
-  <img src="docs/screenshots/ai-agent-workspace.svg" width="95%" alt="SmartPlacementPredictions AI Agent Workspace">
-  <br><em>AI Agent Workspace — captured from the supplied project demo video</em>
+  <img src="docs/screenshots/ai-agent-workspace.jpg" width="49%" alt="SmartPlacementPredictions AI Agent Workspace">
+  <img src="docs/screenshots/ml-algorithm-comparison.jpg" width="49%" alt="Machine Learning Algorithm Comparison">
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/ml-algorithm-comparison.svg" width="95%" alt="Machine Learning Algorithm Comparison">
-  <br><em>Machine Learning Model Comparison — captured from the supplied project demo video</em>
+  <em>AI Agent Workspace</em> &nbsp; · &nbsp; <em>ML Model Comparison</em>
 </p>
+
 
 ## 🚀 Features
 
