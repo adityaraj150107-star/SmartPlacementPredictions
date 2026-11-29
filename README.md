@@ -39,21 +39,36 @@ The application includes a Flask web interface, a FastAPI backend, persistent SQ
 
 ## 🖥️ Project GUI
 
-A quick look at the SmartPlacementPredictions workspace and its machine-learning model comparison dashboard.
+A visual overview of the main SmartPlacementPredictions modules. Each screenshot is presented in a clean, titled gallery so visitors can identify the feature before viewing its interface.
 
-<p align="center">
-  <img src="docs/screenshots/AI_Agent_workspace.png" width="48%" alt="SmartPlacementPredictions AI Agent Workspace">
-  <img src="docs/screenshots/Career_Opportunities.png" width="48%" alt="Career Opportunities">
-  <br>
-  <img src="docs/screenshots/ML_Predictions.png" width="48%" alt="Machine Learning Predictions Algorithms">
-  <img src="docs/screenshots/Resume_Analyzer.png" width="48%" alt="Resume Analyzer">
-  <br>
-  <img src="docs/screenshots/Student_Information.png" width="48%" alt="Student Information">
-</p>
-
-<p align="center">
-  <em>AI Agent Workspace</em> &nbsp; · &nbsp; <em>ML Model Comparison</em>
-</p>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <strong>🤖 AI Agent Workspace</strong><br><br>
+      <img src="docs/screenshots/AI_Agent_workspace.png" width="100%" alt="AI Agent Workspace">
+    </td>
+    <td width="50%" align="center">
+      <strong>🏢 Career Opportunities</strong><br><br>
+      <img src="docs/screenshots/Career_Opportunities.png" width="100%" alt="Career Opportunities">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <strong>📊 Machine Learning Predictions</strong><br><br>
+      <img src="docs/screenshots/ML_Predictions.png" width="100%" alt="Machine Learning Predictions">
+    </td>
+    <td width="50%" align="center">
+      <strong>📄 Resume Analyzer</strong><br><br>
+      <img src="docs/screenshots/Resume_Analyzer.png" width="100%" alt="Resume Analyzer">
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <strong>👤 Student Information</strong><br><br>
+      <img src="docs/screenshots/Student_Information.png" width="75%" alt="Student Information">
+    </td>
+  </tr>
+</table>
 
 
 ## 🚀 Features
